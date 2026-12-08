@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <!-- PixioX — pixel X, centre P, background #FAF4F0, black pixels, P with rounded corners like the pixels -->
+  <rect width="1024" height="1024" fill="#FAF4F0"/>
+  <g fill="#111111">
+    <rect x="210" y="210" width="108" height="108" rx="8"/>
+    <rect x="706" y="210" width="108" height="108" rx="8"/>
+    <rect x="334" y="334" width="108" height="108" rx="8"/>
+    <rect x="582" y="334" width="108" height="108" rx="8"/>
+    <rect x="334" y="582" width="108" height="108" rx="8"/>
+    <rect x="582" y="582" width="108" height="108" rx="8"/>
+    <rect x="210" y="706" width="108" height="108" rx="8"/>
+    <rect x="706" y="706" width="108" height="108" rx="8"/>
+  </g>
+  <polyline points="468,566 468,468 556,468 556,520 468,520" fill="none" stroke="#111111" stroke-width="20" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
